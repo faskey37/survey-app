@@ -1,0 +1,26 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.resultContainer {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.resultItem {
+  margin-bottom: 1.5rem;
+}
+
+.resultItem span:first-child {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
